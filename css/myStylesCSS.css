@@ -147,6 +147,21 @@ transform: scaleY(-2) translateY(50%);
   /*border: 0px solid black;*/
 }
 
+/* Poetry banner text: cream links with a dark shadow so they stand out from the photo */
+.headerPoetry h1 {
+  text-shadow: 0 0 4px black, 0 2px 8px black;
+}
+
+.headerPoetry h3 {
+  color: navajowhite;
+  font-size: 140%;
+  text-shadow: 0 0 4px black, 0 2px 8px black;
+}
+
+.headerPoetry a:hover h3 {
+  color: white;
+}
+
 .headerLagniappe {
   background-color: black;
   padding: 10%;
